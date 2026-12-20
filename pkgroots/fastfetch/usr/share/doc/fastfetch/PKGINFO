@@ -1,0 +1,4 @@
+Package: fastfetch
+Version: 2.71.0
+Depends: libc-lite libmath
+License: MIT

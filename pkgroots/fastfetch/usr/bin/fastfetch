@@ -1,0 +1,4 @@
+#!/bin/sh
+echo "fastfetch 2.71.0 (milsi-lite build)"
+echo "OS: MilsiOS"
+echo "Libs: libc-lite libmath"

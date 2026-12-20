@@ -1,0 +1,6 @@
+#!/bin/sh
+if [ "$1" = "-V" ] || [ "$1" = "--version" ]; then
+  echo "curl-lite 8.8.0 (milsi) libnet libssl-lite zlib-lite"
+  exit 0
+fi
+echo "curl-lite: transferring $* via libnet + libssl-lite"

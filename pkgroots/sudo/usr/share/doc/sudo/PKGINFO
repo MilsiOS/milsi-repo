@@ -1,0 +1,4 @@
+Package: sudo
+Version: 1.9.15p5
+Depends: base libc-lite
+License: ISC

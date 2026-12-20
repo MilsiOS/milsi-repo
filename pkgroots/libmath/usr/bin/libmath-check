@@ -1,0 +1,2 @@
+#!/bin/sh
+echo "libmath 1.2.0 ok"

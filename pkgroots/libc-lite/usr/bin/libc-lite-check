@@ -1,0 +1,2 @@
+#!/bin/sh
+echo "libc-lite 2.38-milsi1 ok"

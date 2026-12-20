@@ -1,0 +1,2 @@
+#!/bin/sh
+echo "libssl-lite 3.2.1 ok"

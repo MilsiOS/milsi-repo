@@ -1,0 +1,4 @@
+#!/bin/sh
+if [ "$1" = "--version" ]; then echo "Python 3.12.4 (milsi-lite)"; exit 0; fi
+echo "Python 3.12.4 (milsi-lite) on libc-lite/libmath/zlib-lite"
+echo 'Type "help" for more information.'

@@ -1,0 +1,4 @@
+Package: curl-lite
+Version: 8.8.0
+Depends: libnet libssl-lite zlib-lite
+License: curl

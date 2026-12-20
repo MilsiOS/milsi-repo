@@ -1,0 +1,4 @@
+Package: libnet
+Version: 1.4.0
+Depends: libc-lite
+License: MIT

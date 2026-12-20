@@ -1,0 +1,4 @@
+Package: hello
+Version: 1.0.0
+Depends: base libc-lite
+License: GPL-3.0-or-later

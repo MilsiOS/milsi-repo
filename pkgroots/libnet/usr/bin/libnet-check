@@ -1,0 +1,2 @@
+#!/bin/sh
+echo "libnet 1.4.0 ok"
