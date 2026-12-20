@@ -1,0 +1,13 @@
+﻿{
+  "schema": "milsi-repo-index",
+  "version": 1,
+  "generated_at": "2026-01-01T00:00:00Z",
+  "hash_algorithm": "sha256",
+  "index_sha256_selftest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "packages": [
+    {"name":"hello","version":"1.0.0","description":"A friendly greeter","url":"https://example.org/hello","license":"MIT","depends":[],"provides":"","conflicts":"","filename":"hello-1.0.0.tar.gz","size":203,"sha256":"sha256:a0db37dcbab5f7f5255afbb35af6de63183ea92b2cf22e67ec24711348ebb87d","architecture":"x86_64"},
+    {"name":"fastfetch","version":"2.71.0","description":"A fast system information tool","url":"https://github.com/fastfetch-cli/fastfetch","license":"MIT","depends":[],"provides":"","conflicts":"","filename":"fastfetch-2.71.0.tar.gz","size":194,"sha256":"sha256:cf9993317a23fe38d9321142d978c38f37e99fd561a6c7e9cdcd302e911644fd","architecture":"x86_64"},
+    {"name":"nano","version":"8.7.1","description":"A small and friendly text editor","url":"https://www.nano-editor.org","license":"GPL-3.0","depends":[],"provides":"","conflicts":"","filename":"nano-8.7.1.tar.gz","size":190,"sha256":"sha256:7da25239da7ff3701db7a5329120deddcaf80d46a8511dfa61e59b90fdf6f828","architecture":"x86_64"},
+    {"name":"sudo","version":"1.9.15p5","description":"Execute a command as another user","url":"https://www.sudo.ws","license":"ISC","depends":[],"provides":"","conflicts":"","filename":"sudo-1.9.15p5.tar.gz","size":189,"sha256":"sha256:ab4219d897b6ca2dbf1a49ddec7fbd627dec741e26c2080cefc85d1d6b9853ff","architecture":"x86_64"}
+  ]
+}

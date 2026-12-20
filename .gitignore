@@ -1,0 +1,8 @@
+﻿/target
+**/*.rs.bk
+Cargo.lock
+milsi-data/
+*.log
+.DS_Store
+.idea/
+.vscode/
