@@ -1,4 +1,0 @@
-Package: git-lite
-Version: 2.45.1
-Depends: curl-lite libssl-lite zlib-lite
-License: GPL-2.0-only

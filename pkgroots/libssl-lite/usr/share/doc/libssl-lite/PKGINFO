@@ -1,4 +1,0 @@
-Package: libssl-lite
-Version: 3.2.1
-Depends: libc-lite libmath
-License: Apache-2.0

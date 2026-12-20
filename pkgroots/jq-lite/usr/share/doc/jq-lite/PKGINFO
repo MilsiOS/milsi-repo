@@ -1,4 +1,0 @@
-Package: jq-lite
-Version: 1.7.1
-Depends: libc-lite zlib-lite
-License: MIT

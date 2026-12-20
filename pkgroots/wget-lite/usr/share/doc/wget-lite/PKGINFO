@@ -1,4 +1,0 @@
-Package: wget-lite
-Version: 1.21.4
-Depends: curl-lite libssl-lite
-License: GPL-3.0-or-later

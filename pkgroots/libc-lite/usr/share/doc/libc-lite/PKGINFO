@@ -1,4 +1,0 @@
-Package: libc-lite
-Version: 2.38-milsi1
-Depends: base
-License: LGPL-2.1-or-later

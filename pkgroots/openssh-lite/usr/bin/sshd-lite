@@ -1,2 +1,0 @@
-#!/bin/sh
-echo "sshd-lite 9.7p1 listening stub (libssl-lite libnet zlib-lite)"

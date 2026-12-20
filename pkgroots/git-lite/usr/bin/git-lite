@@ -1,7 +1,0 @@
-#!/bin/sh
-case "$1" in
-  --version|version) echo "git-lite version 2.45.1 (milsi)";;
-  init) echo "Initialized empty repository (git-lite 2.45.1)";;
-  clone) echo "Cloning into target using curl-lite..."; echo "done.";;
-  *) echo "git-lite 2.45.1: unknown subcommand $1";;
-esac

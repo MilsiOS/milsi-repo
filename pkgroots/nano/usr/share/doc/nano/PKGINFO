@@ -1,4 +1,0 @@
-Package: nano
-Version: 8.7.1
-Depends: base libc-lite
-License: GPL-3.0-or-later

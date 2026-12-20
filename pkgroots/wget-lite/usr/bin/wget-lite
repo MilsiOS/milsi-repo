@@ -1,2 +1,0 @@
-#!/bin/sh
-echo "wget-lite 1.21.4 (milsi): downloading $1 via curl-lite stack"

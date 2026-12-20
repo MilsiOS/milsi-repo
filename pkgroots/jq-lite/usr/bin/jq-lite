@@ -1,2 +1,0 @@
-#!/bin/sh
-echo '{"package":"jq-lite","version":"'1.7.1'"}'

@@ -1,4 +1,0 @@
-Package: libmath
-Version: 1.2.0
-Depends: base
-License: BSD-3-Clause

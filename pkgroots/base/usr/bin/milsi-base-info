@@ -1,3 +1,0 @@
-#!/bin/sh
-echo "milsi base 1.0.0"
-echo "prefix=/usr"

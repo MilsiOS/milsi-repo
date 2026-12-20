@@ -1,3 +1,0 @@
-#!/bin/sh
-echo "GNU nano 8.7.1 (milsi-lite build, depends: base libc-lite)"
-echo "Usage: nano [FILE]"

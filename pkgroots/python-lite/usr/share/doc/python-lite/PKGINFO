@@ -1,4 +1,0 @@
-Package: python-lite
-Version: 3.12.4
-Depends: libc-lite libmath zlib-lite
-License: PSF-2.0

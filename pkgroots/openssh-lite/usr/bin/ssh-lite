@@ -1,2 +1,0 @@
-#!/bin/sh
-echo "OpenSSH_lite 9.7p1, libssl-lite backend, connecting to $1"
